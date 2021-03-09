@@ -1,0 +1,27 @@
+# Ensemble Methods
+
+In this repo we will have another look at ensemble methods.
+
+## Task
+
+Please work in pairs through all the notebooks in this particular order:
+
+1. [Voting Methods](1_Voting_Ensemble_Methods.ipynb)
+2. [XGBoost Example](2_Applying_XGBOOST.ipynb)
+3. [Adaboost in Python](3_Adaboost_Python.ipynb)
+4. [Classification Exercise](4_Comparison_Classification_Algorithms_Exercise.ipynb)
+
+If you get stuck at the exercise in notebook four you can have a look at the [solution notebook](4_SOLUTON_Comparison_Classification_Algorithms.ipynb). 
+
+
+## Environment
+
+Use the [requirements](requirements.txt) file in this repo to create a new environment.
+
+```BASH
+pyenv local 3.8.5
+python -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+```
