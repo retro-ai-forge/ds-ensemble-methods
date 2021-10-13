@@ -11,7 +11,7 @@ Please work in pairs through all the notebooks in this particular order:
 3. [Adaboost in Python](3_Adaboost_Python.ipynb)
 4. [Classification Exercise](4_Comparison_Classification_Algorithms_Exercise.ipynb)
 
-If you get stuck at the exercise in notebook four you can have a look at the solution notebook in the solution-branch.
+If you get stuck at the exercise in notebook four you can have a look at the [solution notebook](4_SOLUTON_Comparison_Classification_Algorithms.ipynb).
 
 
 ## Environment
