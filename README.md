@@ -11,7 +11,7 @@ Please work in pairs through all the notebooks in this particular order:
 3. [Adaboost in Python](3_Adaboost_Python.ipynb)
 4. [Classification Exercise](4_Comparison_Classification_Algorithms_Exercise.ipynb)
 
-If you get stuck at the exercise in notebook four you can have a look at the [solution notebook](4_SOLUTON_Comparison_Classification_Algorithms.ipynb). 
+If you get stuck at the exercise in notebook four you can have a look at the solution notebook in the solution-branch.
 
 
 ## Environment
@@ -19,7 +19,7 @@ If you get stuck at the exercise in notebook four you can have a look at the [so
 There are two ways to create and activate a new virtual environment for this repo. You can either use the [requirements](requirements.txt) file and run the following commands...
 
 ```BASH
-pyenv local 3.8.5
+pyenv local 3.9.4
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
