@@ -32,3 +32,5 @@ pip install -r requirements.txt
 make setup
 ```
 After creating the environment using the makefile you still need to activate it running the `source` command!
+
+*Note: If there are errors during environment setup, try removing the versions from the failing packages in the requirements file.*
