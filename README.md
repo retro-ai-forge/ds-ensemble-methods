@@ -1,6 +1,6 @@
 # Ensemble Methods
 
-In this repo we will have another look at ensemble methods.
+In this repo we will have another look at ensemble methods. 
 
 ## Task
 
@@ -8,13 +8,19 @@ Please work in pairs through all the notebooks in this particular order:
 
 1. [Voting Methods](1_Voting_Ensemble_Methods.ipynb)
 2. [XGBoost Example](2_Applying_XGBOOST.ipynb)
-3. [Adaboost in Python](3_Adaboost_Python.ipynb)
-4. [Classification Exercise](4_Comparison_Classification_Algorithms_Exercise.ipynb)
+3. [Classification Exercise](3_Comparison_Classification_Algorithms_Exercise.ipynb)
+4. [OPTIONAL Adaboost in Python](4_OPTIONAL_Adaboost_Python.ipynb)
 
-If you get stuck at the exercise in notebook four you can have a look at the solution notebook in the solution-branch.
+If you get stuck at the exercise you can have a look at the solution notebook in the solution-branch.
 
 
 ## Environment
+
+Before you can install xgboost in your new environment you need to install cmake. If you haven't done it yet, run the following command:
+
+```BASH
+brew install cmake
+```
 
 There are two ways to create and activate a new virtual environment for this repo. You can either use the [requirements](requirements.txt) file and run the following commands...
 
