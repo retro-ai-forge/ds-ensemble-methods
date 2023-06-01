@@ -25,7 +25,7 @@ brew install cmake
 There are two ways to create and activate a new virtual environment for this repo. You can either use the [requirements](requirements.txt) file and run the following commands...
 
 ```BASH
-pyenv local 3.9.8
+pyenv local 3.11.3
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
