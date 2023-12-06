@@ -122,6 +122,7 @@ Before you can install `xgboost` in your new environment you need to install `cm
    For `PowerShell` CLI :
 
     ```PowerShell
+    pyenv local 3.11.3
     python -m venv .venv
     .venv\Scripts\Activate.ps1
     pip install --upgrade pip
@@ -129,7 +130,9 @@ Before you can install `xgboost` in your new environment you need to install `cm
     ```
 
     For `Git-Bash` CLI :
-    ```
+  
+    ```BASH
+    pyenv local 3.11.3
     python -m venv .venv
     source .venv/Scripts/activate
     pip install --upgrade pip
