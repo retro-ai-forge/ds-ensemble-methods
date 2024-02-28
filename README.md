@@ -1,3 +1,4 @@
+[![Shipping files](https://github.com/neuefische/ds-ensemble-methods/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-ensemble-methods/actions/workflows/workflow-02.yml)
 # Ensemble Methods
 
 In this repo we will have another look at ensemble methods. 
