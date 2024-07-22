@@ -126,7 +126,7 @@ Before you can install `xgboost` in your new environment you need to install `cm
     pyenv local 3.11.3
     python -m venv .venv
     .venv\Scripts\Activate.ps1
-    pip install --upgrade pip
+    python -m pip install --upgrade pip
     pip install -r requirements.txt
     ```
 
@@ -136,7 +136,7 @@ Before you can install `xgboost` in your new environment you need to install `cm
     pyenv local 3.11.3
     python -m venv .venv
     source .venv/Scripts/activate
-    pip install --upgrade pip
+    python -m pip install --upgrade pip
     pip install -r requirements.txt
     ```
  
